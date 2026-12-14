@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Case Trainer",
+  "description": "تطبيق تدريبي سريري للصيادلة المجتمعية مستند إلى مراجع BNF و NICE و WHO",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
